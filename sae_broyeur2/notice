@@ -1,0 +1,18 @@
+utilisation de sae_delete.sh :
+
+./sae_delete.sh [nom_elt] [mdp]
+
+-> 'nom_elt' peut être un fichier ou un dossier et il peut y avoir autant d'éléments qu'on le souhaite.
+-> 'mdp' représente le mot de âsse de transposition.
+-> Si un élément que l'on souhaite supprimer a le même nom que le mdp, cet élément ne sera pas supprimé.
+
+
+Utilisation de sae_restore.sh :
+
+./sae_restore.sh [option] [nom_elt] [mdp]
+
+-> 'nom_elt' peut être un fichier ou un dossier et il peut y avoir autant d'éléments qu'on le souhaite.
+-> 'mdp' représente le mot de âsse de transposition.
+Il y a 2 options facultatives :
+-> -r permet de recréer l'arborescence d'un fichier supprimé.
+-> -d permet de restaurer les éléments directement dans un dossier, déja existant ou non.
